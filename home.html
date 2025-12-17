@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="bg-stone-800">
+    <main class="max-w-md min-h-screen bg-gray-200 mx-auto">
+        <header>
+            <nav class="text-center py-10">
+                <!-- Main Balance  -->
+                <div class="stats shadow ">
+                    <div class="stat">
+                        <div class="stat-title">Available Balance</div>
+                        <div id="main-balance" class="stat-value">7000</div>
+                    </div>
+                </div>
+                <!-- divider  -->
+                   <div class="divider"></div>
+                   <!-- Add Money form Start  -->
+                    <div class="card-body">
+        <fieldset class="fieldset">
+          <label class="label">Amount</label>
+          <input id="amount-input" type="text" class="input border-none" placeholder="Add Money Amount" required />
+          <label class="label">Pin Number</label>
+          <input id="pin-input-addmoney" type="password" class="input border-none" placeholder="Enter Your Pin" required />
+          <button id="btn-add-money" class="btn bg-blue-500 border-none rounded-lg btn-neutral mt-4">Add Money</button>
+        </fieldset>
+      </div>
+                   <!-- Add Money form Ends  -->
+            </nav>
+        </header>
+    </main>
+    <script src="./js/addMoney.js"></script>
+</body>
+
+</html>
